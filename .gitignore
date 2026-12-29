@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Скомпилированные артефакты (раскомментируй, если не хочешь коммитить DLL)
+# *.dll
+# *.exe
+# *.o
+# *.so
